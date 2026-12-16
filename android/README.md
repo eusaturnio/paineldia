@@ -14,6 +14,13 @@ e ligue o Painel do Dia em **Acesso a notificações**. Se a chave estiver cinza
 Configurações › Apps › Painel do Dia, toque nos 3 pontinhos e escolha **Permitir configurações
 restritas**. O app só olha o que está tocando; nada sai do celular.
 
+## Modo Em espera
+Toque em **Em espera** na barra de cima, ou ligue o carregador com o app aberto. Deslize para os
+lados para trocar entre relógio, clima e agenda, e música (com voltar, tocar/pausar e avançar).
+Das 22h às 6h fica vermelho e fraco. Para abrir sozinho com o celular travado e carregando, vá em
+**Ajustes › Proteção de tela do Android** e escolha o Painel do Dia (nem todo celular tem essa opção).
+Os botões da música usam o mesmo acesso do card da música.
+
 ## Atualização pelo celular
 O app lê o `android/versao.json` deste repositório uma vez por dia, baixa o APK, confere o
 `sha256` e pede para instalar. Para publicar uma versão nova: suba o APK novo (assinado com a

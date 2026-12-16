@@ -1,8 +1,8 @@
 {
-  "versao": "1.1",
-  "codigo": 2,
+  "versao": "1.2",
+  "codigo": 3,
   "apk": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/android/painel-do-dia.apk",
-  "sha256": "3394e490eb4db06e31f6487a02e3df74f1daa50e50379a056b6d04388b47f333",
-  "notas": "Agora deitado, com a opção de girar 180° em Ajustes. Mostra um card com a capa da música ou do vídeo que está tocando (Spotify, YouTube e outros).",
-  "tamanho_kb": 817
+  "sha256": "1d89c88da75d5db2e27ece2c2bb182f34edac79ccc3fa234117c65b494ef3691",
+  "notas": "Novo modo Em espera: relógio grande, clima e agenda, e a música com botões de voltar, tocar/pausar e avançar. Abre sozinho ao ligar o carregador e fica vermelho e fraco à noite.",
+  "tamanho_kb": 833
 }
