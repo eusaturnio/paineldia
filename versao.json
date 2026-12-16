@@ -1,7 +1,7 @@
 {
-  "versao": "11.2",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.2.zip",
-  "sha256": "090134c15e1adf28a838f50f48426e1414dd915be6fd6673830d83dc355eb0d1",
-  "notas": "O endereço das atualizações agora vem dentro do plugin: não precisa mais do bloco atualizacao no eventos.json.",
-  "tamanho_kb": 353
+  "versao": "11.3",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.3.zip",
+  "sha256": "66addd8a64acfa1a70970ca242e1653746233810c3f3e5e98dadb27c7d160923",
+  "notas": "Login do Firebase pelo próprio Kindle nas Receitas (a senha não fica guardada) e card El Niño no Clima.",
+  "tamanho_kb": 368
 }

@@ -13,3 +13,8 @@ Para publicar uma versão nova: suba o zip novo, e no `versao.json` troque `vers
 `sha256` (`sha256sum arquivo.zip`) e `notas`.
 
 **Nunca coloque o `eventos.json` aqui**: ele tem chaves e senhas.
+
+## clima.json
+O card El Niño lê a previsão da quadra chuvosa da FUNCEME deste arquivo, uma vez por dia.
+Enquanto não sai, deixe `status` como `aguardando`. Quando a FUNCEME publicar, troque para
+`publicado` e escreva em `resumo` (curto, aparece no card) e `texto` (aparece ao tocar).
