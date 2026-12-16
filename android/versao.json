@@ -1,8 +1,8 @@
 {
-  "versao": "1.0",
-  "codigo": 1,
+  "versao": "1.1",
+  "codigo": 2,
   "apk": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/android/painel-do-dia.apk",
-  "sha256": "c023a8c45e16e26112a792f9966286674806bcc7d032ec33b87659bf5a361e1e",
-  "notas": "Primeira versão do Painel do Dia no celular: as mesmas abas do Kindle, em cores e com toque.",
-  "tamanho_kb": 805
+  "sha256": "3394e490eb4db06e31f6487a02e3df74f1daa50e50379a056b6d04388b47f333",
+  "notas": "Agora deitado, com a opção de girar 180° em Ajustes. Mostra um card com a capa da música ou do vídeo que está tocando (Spotify, YouTube e outros).",
+  "tamanho_kb": 817
 }
