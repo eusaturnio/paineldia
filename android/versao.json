@@ -1,0 +1,8 @@
+{
+  "versao": "1.0",
+  "codigo": 1,
+  "apk": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/android/painel-do-dia.apk",
+  "sha256": "c023a8c45e16e26112a792f9966286674806bcc7d032ec33b87659bf5a361e1e",
+  "notas": "Primeira versão do Painel do Dia no celular: as mesmas abas do Kindle, em cores e com toque.",
+  "tamanho_kb": 805
+}
