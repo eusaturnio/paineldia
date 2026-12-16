@@ -1,7 +1,7 @@
 {
-  "versao": "11.3",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.3.zip",
-  "sha256": "66addd8a64acfa1a70970ca242e1653746233810c3f3e5e98dadb27c7d160923",
-  "notas": "Login do Firebase pelo próprio Kindle nas Receitas (a senha não fica guardada) e card El Niño no Clima.",
+  "versao": "11.4",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.4.zip",
+  "sha256": "0296e5465b47110fe38cc6cb5e17c2d6118289eb77179a4abf43930b989183e9",
+  "notas": "Corrige o Wi-Fi que ficava preso em \"Ligando o Wi-Fi\". Inclui o login do Firebase nas Receitas e o card El Niño no Clima.",
   "tamanho_kb": 368
 }
