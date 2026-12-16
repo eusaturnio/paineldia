@@ -1,7 +1,7 @@
 {
-  "versao": "11.5",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.5.zip",
-  "sha256": "0977e98dc4fc2868a4bab8d7ebbc02f40f4b5dfbb4f0f7ea04031c4b25748791",
-  "notas": "Refresh completo da tela a cada troca de página (abas, páginas e pop-ups).",
+  "versao": "11.6",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.6.zip",
+  "sha256": "1335a975718c1a51ccfdf2b8e6cdfb51f6c8f329d4608e9b98233586da4d699b",
+  "notas": "Depois de reiniciar, volta direto para o painel. O calendário não mostra mais os dias que já passaram.",
   "tamanho_kb": 368
 }
