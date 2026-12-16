@@ -1,7 +1,7 @@
 {
-  "versao": "11.1",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.1.zip",
-  "sha256": "6f416c034f560a51d06ea0575fa69aecb5e73830bde20a16365c3b6e5e324468",
-  "notas": "Fontes certas no Kindle, setas e X visíveis, relógio sem atraso, datas passadas escondidas, chuva só das horas que faltam e aviso claro quando o Firebase pede login.",
+  "versao": "11.2",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.2.zip",
+  "sha256": "090134c15e1adf28a838f50f48426e1414dd915be6fd6673830d83dc355eb0d1",
+  "notas": "O endereço das atualizações agora vem dentro do plugin: não precisa mais do bloco atualizacao no eventos.json.",
   "tamanho_kb": 353
 }
