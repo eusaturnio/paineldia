@@ -1,7 +1,7 @@
 {
-  "versao": "11.4",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.4.zip",
-  "sha256": "0296e5465b47110fe38cc6cb5e17c2d6118289eb77179a4abf43930b989183e9",
-  "notas": "Corrige o Wi-Fi que ficava preso em \"Ligando o Wi-Fi\". Inclui o login do Firebase nas Receitas e o card El Niño no Clima.",
+  "versao": "11.5",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.5.zip",
+  "sha256": "0977e98dc4fc2868a4bab8d7ebbc02f40f4b5dfbb4f0f7ea04031c4b25748791",
+  "notas": "Refresh completo da tela a cada troca de página (abas, páginas e pop-ups).",
   "tamanho_kb": 368
 }
