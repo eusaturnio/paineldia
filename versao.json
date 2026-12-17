@@ -1,7 +1,7 @@
 {
-  "versao": "11.9",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.9.zip",
-  "sha256": "1fa3beca4607e6d8033b272f63e7729997981fedc1e1f4fba7fbc85c1277d36c",
-  "notas": "A aba Plantas mostra o jarro de hibisco em ASCII 3D girando.",
-  "tamanho_kb": 455
+  "versao": "11.10",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.10.zip",
+  "sha256": "33b4810f9f8de69d87cd7994f17d7752a58f3049ab0cc3f4fc0ef35b09c3d959",
+  "notas": "A aba Plantas volta para o vaso de sete flores em ASCII e gira mais rápido.",
+  "tamanho_kb": 440
 }
