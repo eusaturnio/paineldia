@@ -1,7 +1,7 @@
 {
-  "versao": "11.7",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.7.zip",
-  "sha256": "8a551a910a723c7f639aeb7819b2076b73ef0d656ffd1fc5afda14fad1de4b33",
-  "notas": "Kindle e Wi-Fi sempre ligados com o painel aberto. Nova economia de bateria nos Ajustes. Card El Niño sem itens vazios.",
-  "tamanho_kb": 372
+  "versao": "11.8",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.8.zip",
+  "sha256": "5d72b4e87f813253df68a300999ddcf1db080f701baf9c1bdb023c6c02f2c37b",
+  "notas": "Datas de outro mês mostram o mês e comemorações de um dia só não repetem mais. Letras maiores e mais escuras. Nova opção LINHAS DA TELA nos Ajustes.",
+  "tamanho_kb": 373
 }
