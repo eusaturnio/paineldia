@@ -1,7 +1,7 @@
 {
-  "versao": "11.11",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.11.zip",
-  "sha256": "f10161d74987f4de230d1dc03a2ef6c2be5d4c48edd632984d9fe236c69824e3",
-  "notas": "Ajustes com um botão só: VERIFICAR ATUALIZAÇÃO. Saiu o botão de voltar versão. Vaso de sete flores girando mais rápido.",
-  "tamanho_kb": 440
+  "versao": "11.12",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.12.zip",
+  "sha256": "15776f3d03990b269286fe38a9d5989f850b7a3cf68e8e3478995516d54e3895",
+  "notas": "Vaso da aba Plantas mais nítido: quadros refeitos para o e-ink, e quando para aparece em 16 tons de cinza.",
+  "tamanho_kb": 443
 }
