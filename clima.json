@@ -5,5 +5,13 @@
     "texto": "A FUNCEME ainda não divulgou a previsão da quadra chuvosa de 2027 (fevereiro a maio). Ela costuma sair no começo do ano.",
     "ano": 2027,
     "fonte": "FUNCEME"
+  },
+  "enso": {
+    "anom": 2.3,
+    "resumo": "Muito forte",
+    "referencia": "novembro de 2026",
+    "divulgado": "10/12/2026",
+    "texto": "A NOAA diz que o El Niño forte a muito forte deve seguir até março de 2027 e enfraquecer depois.",
+    "fonte": "NOAA CPC, boletim mensal de 10/12/2026"
   }
 }

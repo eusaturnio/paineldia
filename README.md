@@ -18,3 +18,7 @@ Para publicar uma versão nova: suba o zip novo, e no `versao.json` troque `vers
 O card El Niño lê a previsão da quadra chuvosa da FUNCEME deste arquivo, uma vez por dia.
 Enquanto não sai, deixe `status` como `aguardando`. Quando a FUNCEME publicar, troque para
 `publicado` e escreva em `resumo` (curto, aparece no card) e `texto` (aparece ao tocar).
+
+O bloco `enso` é a reserva do El Niño (v11.7): o painel usa quando não consegue ler o índice
+semanal da NOAA. Atualize uma vez por mês, depois do boletim da NOAA (segunda quinta-feira):
+`anom` (Niño 3.4 do mês, em °C), `resumo` (curto), `referencia` (mês), `divulgado` e `texto`.
