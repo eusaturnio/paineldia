@@ -1,7 +1,7 @@
 {
-  "versao": "11.10",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.10.zip",
-  "sha256": "33b4810f9f8de69d87cd7994f17d7752a58f3049ab0cc3f4fc0ef35b09c3d959",
-  "notas": "A aba Plantas volta para o vaso de sete flores em ASCII e gira mais rápido.",
+  "versao": "11.11",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.11.zip",
+  "sha256": "f10161d74987f4de230d1dc03a2ef6c2be5d4c48edd632984d9fe236c69824e3",
+  "notas": "Ajustes com um botão só: VERIFICAR ATUALIZAÇÃO. Saiu o botão de voltar versão. Vaso de sete flores girando mais rápido.",
   "tamanho_kb": 440
 }
