@@ -1,8 +1,8 @@
 {
-  "versao": "1.2",
-  "codigo": 3,
+  "versao": "1.3",
+  "codigo": 4,
   "apk": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/android/painel-do-dia.apk",
-  "sha256": "1d89c88da75d5db2e27ece2c2bb182f34edac79ccc3fa234117c65b494ef3691",
-  "notas": "Novo modo Em espera: relógio grande, clima e agenda, e a música com botões de voltar, tocar/pausar e avançar. Abre sozinho ao ligar o carregador e fica vermelho e fraco à noite.",
-  "tamanho_kb": 833
+  "sha256": "10fb5c9caf43d387c3f701de9e592261a7166fa979fa63ee57d59967a352d706",
+  "notas": "O app volta ao desenho do Kindle: abas em cima, preto e branco, as mesmas letras, cards e posições em todas as telas. O modo Em espera também ficou no visual do Kindle.",
+  "tamanho_kb": 857
 }

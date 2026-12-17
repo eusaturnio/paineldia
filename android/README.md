@@ -1,6 +1,8 @@
 # Painel do Dia (Android)
 
-O mesmo painel do Kindle, deitado, em cores e com toque. Feito para o Moto E13 (Android 8 ou mais novo).
+O mesmo painel do Kindle, deitado e com toque: o mesmo desenho em preto e branco, com as mesmas
+letras, cards e posições. A tela tem 800 pontos de largura como a do Kindle; o que não cabe na
+altura do celular rola para cima. Feito para o Moto E13 (Android 8 ou mais novo).
 
 ## Instalar
 Baixe o `painel-do-dia.apk` no celular, abra o arquivo e permita instalar apps dessa origem.
@@ -15,9 +17,9 @@ Configurações › Apps › Painel do Dia, toque nos 3 pontinhos e escolha **Pe
 restritas**. O app só olha o que está tocando; nada sai do celular.
 
 ## Modo Em espera
-Toque em **Em espera** na barra de cima, ou ligue o carregador com o app aberto. Deslize para os
+Toque na **lua** da barra de cima, ou ligue o carregador com o app aberto. Deslize para os
 lados para trocar entre relógio, clima e agenda, e música (com voltar, tocar/pausar e avançar).
-Das 22h às 6h fica vermelho e fraco. Para abrir sozinho com o celular travado e carregando, vá em
+Das 22h às 6h a tela fica bem fraca. Para abrir sozinho com o celular travado e carregando, vá em
 **Ajustes › Proteção de tela do Android** e escolha o Painel do Dia (nem todo celular tem essa opção).
 Os botões da música usam o mesmo acesso do card da música.
 
