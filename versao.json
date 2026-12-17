@@ -1,7 +1,7 @@
 {
-  "versao": "11.12",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.12.zip",
-  "sha256": "15776f3d03990b269286fe38a9d5989f850b7a3cf68e8e3478995516d54e3895",
-  "notas": "Vaso da aba Plantas mais nítido: quadros refeitos para o e-ink, e quando para aparece em 16 tons de cinza.",
-  "tamanho_kb": 443
+  "versao": "11.13",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.13.zip",
+  "sha256": "41e026feecdc8e982013371e1a8113829ff58683caef63d7e19be3ea0c136b1b",
+  "notas": "Aba nova: JOGOS, com Sudoku, Nonograma, Rede e Luzes. Funcionam sem Wi-Fi e o jogo fica salvo no Kindle.",
+  "tamanho_kb": 495
 }
