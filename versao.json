@@ -1,7 +1,7 @@
 {
-  "versao": "11.8",
-  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.8.zip",
-  "sha256": "5d72b4e87f813253df68a300999ddcf1db080f701baf9c1bdb023c6c02f2c37b",
-  "notas": "Datas de outro mês mostram o mês e comemorações de um dia só não repetem mais. Letras maiores e mais escuras. Nova opção LINHAS DA TELA nos Ajustes.",
-  "tamanho_kb": 373
+  "versao": "11.9",
+  "zip": "https://raw.githubusercontent.com/eusaturnio/paineldia/main/paineldia.koplugin-v11.9.zip",
+  "sha256": "1fa3beca4607e6d8033b272f63e7729997981fedc1e1f4fba7fbc85c1277d36c",
+  "notas": "A aba Plantas mostra o jarro de hibisco em ASCII 3D girando.",
+  "tamanho_kb": 455
 }
